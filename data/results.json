@@ -2622,7 +2622,7 @@
     },
     {
      "id": "PT17",
-     "name": "Área Metropolitana de Lisboa",
+     "name": "\u00c1rea Metropolitana de Lisboa",
      "cc": "PT",
      "share": 0.43006993006993005,
      "n_identified": 286
@@ -3104,7 +3104,7 @@
     },
     {
      "id": "DEG0",
-     "name": "Thüringen",
+     "name": "Th\u00fcringen",
      "cc": "DE",
      "share": 0.02827087442472058,
      "n_identified": 1521
@@ -3194,7 +3194,7 @@
     },
     {
      "id": "DEG0",
-     "name": "Thüringen",
+     "name": "Th\u00fcringen",
      "cc": "DE",
      "share": 0.01051939513477975,
      "n_identified": 1521
@@ -3421,7 +3421,7 @@
     },
     {
      "id": "BE33",
-     "name": "Prov. Liège",
+     "name": "Prov. Li\u00e8ge",
      "cc": "BE",
      "share": 0.05154639175257732,
      "n_identified": 485
@@ -3483,8 +3483,8 @@
   "Corentin",
   "Tugdual",
   "Gildas",
-  "Méen",
-  "Hervé",
+  "M\u00e9en",
+  "Herv\u00e9",
   "Efflam",
   "Melaine",
   "Senan",
@@ -3559,11 +3559,11 @@
   "Envel",
   "Herbot",
   "Jaoua",
-  "Gonéry",
-  "Thégonnec",
+  "Gon\u00e9ry",
+  "Th\u00e9gonnec",
   "Briac",
   "Jacut",
-  "Mélar",
+  "M\u00e9lar",
   "Conogan",
   "Goustan",
   "Meriadoc",
@@ -3615,7 +3615,7 @@
  "regions": [
   {
    "id": "ES63",
-   "name": "Ciudad Autónoma de Ceuta",
+   "name": "Ciudad Aut\u00f3noma de Ceuta",
    "cc": "ES",
    "km2": 9,
    "n": 10,
@@ -3664,7 +3664,7 @@
   },
   {
    "id": "ES61",
-   "name": "Andalucía",
+   "name": "Andaluc\u00eda",
    "cc": "ES",
    "km2": 87733,
    "n": 2013,
@@ -3705,7 +3705,7 @@
   },
   {
    "id": "ES62",
-   "name": "Región de Murcia",
+   "name": "Regi\u00f3n de Murcia",
    "cc": "ES",
    "km2": 11253,
    "n": 106,
@@ -3779,7 +3779,7 @@
   },
   {
    "id": "PT17",
-   "name": "Área Metropolitana de Lisboa",
+   "name": "\u00c1rea Metropolitana de Lisboa",
    "cc": "PT",
    "km2": 3132,
    "n": 385,
@@ -4025,7 +4025,7 @@
   },
   {
    "id": "ES41",
-   "name": "Castilla y León",
+   "name": "Castilla y Le\u00f3n",
    "cc": "ES",
    "km2": 94447,
    "n": 1783,
@@ -4255,7 +4255,7 @@
   },
   {
    "id": "ES24",
-   "name": "Aragón",
+   "name": "Arag\u00f3n",
    "cc": "ES",
    "km2": 47894,
    "n": 927,
@@ -4296,7 +4296,7 @@
   },
   {
    "id": "ES51",
-   "name": "Cataluña",
+   "name": "Catalu\u00f1a",
    "cc": "ES",
    "km2": 32102,
    "n": 5763,
@@ -4378,7 +4378,7 @@
   },
   {
    "id": "FRJ2",
-   "name": "Midi-Pyrénées",
+   "name": "Midi-Pyr\u00e9n\u00e9es",
    "cc": "FR",
    "km2": 45548,
    "n": 5427,
@@ -4419,7 +4419,7 @@
   },
   {
    "id": "FRL0",
-   "name": "Provence-Alpes-Côte d’Azur",
+   "name": "Provence-Alpes-C\u00f4te d\u2019Azur",
    "cc": "FR",
    "km2": 31756,
    "n": 4048,
@@ -4501,7 +4501,7 @@
   },
   {
    "id": "FRK2",
-   "name": "Rhône-Alpes",
+   "name": "Rh\u00f4ne-Alpes",
    "cc": "FR",
    "km2": 45056,
    "n": 5935,
@@ -4788,7 +4788,7 @@
   },
   {
    "id": "ITC2",
-   "name": "Valle d'Aosta/Vallée d'Aoste",
+   "name": "Valle d'Aosta/Vall\u00e9e d'Aoste",
    "cc": "IT",
    "km2": 3167,
    "n": 245,
@@ -4870,7 +4870,7 @@
   },
   {
    "id": "CH01",
-   "name": "Région lémanique",
+   "name": "R\u00e9gion l\u00e9manique",
    "cc": "CH",
    "km2": 8737,
    "n": 839,
@@ -5403,7 +5403,7 @@
   },
   {
    "id": "ES21",
-   "name": "País Vasco",
+   "name": "Pa\u00eds Vasco",
    "cc": "ES",
    "km2": 6976,
    "n": 971,
@@ -5846,7 +5846,7 @@
   },
   {
    "id": "FRC2",
-   "name": "Franche-Comté",
+   "name": "Franche-Comt\u00e9",
    "cc": "FR",
    "km2": 16298,
    "n": 2081,
@@ -5969,7 +5969,7 @@
   },
   {
    "id": "CH04",
-   "name": "Zürich",
+   "name": "Z\u00fcrich",
    "cc": "CH",
    "km2": 1760,
    "n": 354,
@@ -6010,7 +6010,7 @@
   },
   {
    "id": "DE14",
-   "name": "Tübingen",
+   "name": "T\u00fcbingen",
    "cc": "DE",
    "km2": 9362,
    "n": 1094,
@@ -6683,7 +6683,7 @@
   },
   {
    "id": "BE33",
-   "name": "Prov. Liège",
+   "name": "Prov. Li\u00e8ge",
    "cc": "BE",
    "km2": 3889,
    "n": 511,
@@ -6798,7 +6798,7 @@
   },
   {
    "id": "BE10",
-   "name": "Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest",
+   "name": "R\u00e9gion de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest",
    "cc": "BE",
    "km2": 160,
    "n": 161,
@@ -8020,7 +8020,7 @@
   },
   {
    "id": "AT21",
-   "name": "Kärnten",
+   "name": "K\u00e4rnten",
    "cc": "AT",
    "km2": 9375,
    "n": 1040,
@@ -8225,7 +8225,7 @@
   },
   {
    "id": "AT31",
-   "name": "Oberösterreich",
+   "name": "Ober\u00f6sterreich",
    "cc": "AT",
    "km2": 11984,
    "n": 1213,
@@ -8266,7 +8266,7 @@
   },
   {
    "id": "AT12",
-   "name": "Niederösterreich",
+   "name": "Nieder\u00f6sterreich",
    "cc": "AT",
    "km2": 19365,
    "n": 2490,
@@ -8553,7 +8553,7 @@
   },
   {
    "id": "DEG0",
-   "name": "Thüringen",
+   "name": "Th\u00fcringen",
    "cc": "DE",
    "km2": 16095,
    "n": 2384,
@@ -8881,7 +8881,7 @@
   },
   {
    "id": "DE72",
-   "name": "Gießen",
+   "name": "Gie\u00dfen",
    "cc": "DE",
    "km2": 5420,
    "n": 833,
@@ -8922,7 +8922,7 @@
   },
   {
    "id": "DEA2",
-   "name": "Köln",
+   "name": "K\u00f6ln",
    "cc": "DE",
    "km2": 7369,
    "n": 1935,
@@ -9045,7 +9045,7 @@
   },
   {
    "id": "DEA1",
-   "name": "Düsseldorf",
+   "name": "D\u00fcsseldorf",
    "cc": "DE",
    "km2": 5308,
    "n": 1164,
@@ -9127,7 +9127,7 @@
   },
   {
    "id": "DEA3",
-   "name": "Münster",
+   "name": "M\u00fcnster",
    "cc": "DE",
    "km2": 6980,
    "n": 570,
@@ -9590,7 +9590,7 @@
    "share_mary": 0.22532894736842105,
    "richness100": 26.591712429836907,
    "signature": {
-    "key": "Æthelberht",
+    "key": "\u00c6thelberht",
     "lift": 17.642543859649123,
     "n": 10,
     "share": 0.005482456140350877,
@@ -10349,7 +10349,7 @@
   },
   {
    "id": "DE93",
-   "name": "Lüneburg",
+   "name": "L\u00fcneburg",
    "cc": "DE",
    "km2": 15554,
    "n": 510,
@@ -11164,7 +11164,7 @@
   },
   {
    "id": "DEA2",
-   "name": "Köln",
+   "name": "K\u00f6ln",
    "cc": "DE",
    "richness100": 50.45498422328346,
    "n_identified": 1543,
@@ -11172,7 +11172,7 @@
   },
   {
    "id": "BE10",
-   "name": "Région de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest",
+   "name": "R\u00e9gion de Bruxelles-Capitale/ Brussels Hoofdstedelijk Gewest",
    "cc": "BE",
    "richness100": 49.75749259581777,
    "n_identified": 142,
@@ -11196,7 +11196,7 @@
   },
   {
    "id": "DEA1",
-   "name": "Düsseldorf",
+   "name": "D\u00fcsseldorf",
    "cc": "DE",
    "richness100": 48.943195171108066,
    "n_identified": 848,
@@ -11411,7 +11411,7 @@
   },
   {
    "id": "ITC2",
-   "name": "Valle d'Aosta/Vallée d'Aoste",
+   "name": "Valle d'Aosta/Vall\u00e9e d'Aoste",
    "cc": "IT",
    "key": "Ursus",
    "lift": 390.21771361685524,
@@ -11483,7 +11483,7 @@
   },
   {
    "id": "ES51",
-   "name": "Cataluña",
+   "name": "Catalu\u00f1a",
    "cc": "ES",
    "key": "Genis",
    "lift": 183.21625766871165,
@@ -11495,7 +11495,7 @@
   },
   {
    "id": "FRJ2",
-   "name": "Midi-Pyrénées",
+   "name": "Midi-Pyr\u00e9n\u00e9es",
    "cc": "FR",
    "key": "Germerius",
    "lift": 180.5103616416091,
@@ -11519,7 +11519,7 @@
   },
   {
    "id": "FRK2",
-   "name": "Rhône-Alpes",
+   "name": "Rh\u00f4ne-Alpes",
    "cc": "FR",
    "key": "Ennemond",
    "lift": 163.38136100578728,
@@ -11543,7 +11543,7 @@
   },
   {
    "id": "FRC2",
-   "name": "Franche-Comté",
+   "name": "Franche-Comt\u00e9",
    "cc": "FR",
    "key": "Antide",
    "lift": 137.41985083189903,
@@ -11663,7 +11663,7 @@
   },
   {
    "id": "DE14",
-   "name": "Tübingen",
+   "name": "T\u00fcbingen",
    "cc": "DE",
    "key": "Verena",
    "lift": 55.5495120078956,
@@ -11699,7 +11699,7 @@
   },
   {
    "id": "FRL0",
-   "name": "Provence-Alpes-Côte d’Azur",
+   "name": "Provence-Alpes-C\u00f4te d\u2019Azur",
    "cc": "FR",
    "key": "Pontius",
    "lift": 49.89766913018761,
@@ -11795,7 +11795,7 @@
   },
   {
    "id": "DEA2",
-   "name": "Köln",
+   "name": "K\u00f6ln",
    "cc": "DE",
    "key": "Gereon",
    "lift": 32.81679046811905,
@@ -11807,7 +11807,7 @@
   },
   {
    "id": "DEA3",
-   "name": "Münster",
+   "name": "M\u00fcnster",
    "cc": "DE",
    "key": "Liudger",
    "lift": 31.629152079241738,
@@ -11891,7 +11891,7 @@
   },
   {
    "id": "DEG0",
-   "name": "Thüringen",
+   "name": "Th\u00fcringen",
    "cc": "DE",
    "key": "Wigbert",
    "lift": 24.696356275303646,
@@ -11927,7 +11927,7 @@
   },
   {
    "id": "BE33",
-   "name": "Prov. Liège",
+   "name": "Prov. Li\u00e8ge",
    "cc": "BE",
    "key": "Remaclus",
    "lift": 24.494845360824744,
@@ -11939,7 +11939,7 @@
   },
   {
    "id": "ES41",
-   "name": "Castilla y León",
+   "name": "Castilla y Le\u00f3n",
    "cc": "ES",
    "key": "Cornelius",
    "lift": 22.929423798158883,
@@ -11951,7 +11951,7 @@
   },
   {
    "id": "CH01",
-   "name": "Région lémanique",
+   "name": "R\u00e9gion l\u00e9manique",
    "cc": "CH",
    "key": "Theodor",
    "lift": 21.315508021390375,
@@ -12025,7 +12025,7 @@
    "id": "UKH1",
    "name": "East Anglia",
    "cc": "GB",
-   "key": "Æthelberht",
+   "key": "\u00c6thelberht",
    "lift": 17.642543859649123,
    "n": 10,
    "share": 0.005482456140350877,
@@ -12203,7 +12203,7 @@
   },
   {
    "id": "ES21",
-   "name": "País Vasco",
+   "name": "Pa\u00eds Vasco",
    "cc": "ES",
    "key": "Emilian",
    "lift": 11.16262080073631,
@@ -12383,7 +12383,7 @@
   },
   {
    "id": "AT12",
-   "name": "Niederösterreich",
+   "name": "Nieder\u00f6sterreich",
    "cc": "AT",
    "key": "Rosalia",
    "lift": 7.545301865110934,
@@ -12419,7 +12419,7 @@
   },
   {
    "id": "AT21",
-   "name": "Kärnten",
+   "name": "K\u00e4rnten",
    "cc": "AT",
    "key": "Lambert",
    "lift": 7.376160990712074,
@@ -12467,7 +12467,7 @@
   },
   {
    "id": "ES61",
-   "name": "Andalucía",
+   "name": "Andaluc\u00eda",
    "cc": "ES",
    "key": "Clare",
    "lift": 6.34286072982926,
@@ -12587,7 +12587,7 @@
   },
   {
    "id": "DEA1",
-   "name": "Düsseldorf",
+   "name": "D\u00fcsseldorf",
    "cc": "DE",
    "key": "Clement",
    "lift": 4.556873829756588,
@@ -12995,7 +12995,7 @@
   },
   {
    "id": "ES24",
-   "name": "Aragón",
+   "name": "Arag\u00f3n",
    "cc": "ES",
    "key": "Barbara",
    "lift": 2.8969428007889544,
@@ -13007,7 +13007,7 @@
   },
   {
    "id": "DE93",
-   "name": "Lüneburg",
+   "name": "L\u00fcneburg",
    "cc": "DE",
    "key": "Paul",
    "lift": 2.7523828330066324,
@@ -13055,7 +13055,7 @@
   },
   {
    "id": "AT31",
-   "name": "Oberösterreich",
+   "name": "Ober\u00f6sterreich",
    "cc": "AT",
    "key": "Stephen",
    "lift": 2.6090810138392166,
@@ -13067,7 +13067,7 @@
   },
   {
    "id": "CH04",
-   "name": "Zürich",
+   "name": "Z\u00fcrich",
    "cc": "CH",
    "key": "Joseph",
    "lift": 2.584152689415847,
@@ -13904,80 +13904,81 @@
   "n_iberia_within150": 5120
  },
  "wells": {
-  "n": 1178,
+  "n": 941,
+  "n_coordinate_rows": 1178,
   "by_country": {
-   "IE": 1021,
-   "GB": 117,
-   "IT": 25,
+   "IE": 788,
+   "GB": 114,
+   "IT": 24,
    "FR": 10,
    "NL": 5
   },
-  "n_identified": 593,
-  "ie_n": 1021,
-  "ie_identified": 515,
+  "n_identified": 481,
+  "ie_n": 788,
+  "ie_identified": 406,
   "ie_top": [
    {
     "key": "Brigid",
-    "n": 119,
-    "share": 0.23106796116504855,
+    "n": 109,
+    "share": 0.2684729064039409,
     "church_share": 0.03259726603575184
    },
    {
     "key": "Mary",
-    "n": 88,
-    "share": 0.170873786407767,
+    "n": 77,
+    "share": 0.1896551724137931,
     "church_share": 0.20977917981072555
    },
    {
     "key": "Patrick",
-    "n": 29,
-    "share": 0.05631067961165048,
+    "n": 21,
+    "share": 0.05172413793103448,
     "church_share": 0.08096740273396424
    },
    {
     "key": "Catherine",
-    "n": 21,
-    "share": 0.040776699029126215,
+    "n": 20,
+    "share": 0.04926108374384237,
     "church_share": 0.011041009463722398
-   },
-   {
-    "key": "Ciaran",
-    "n": 19,
-    "share": 0.036893203883495145,
-    "church_share": 0.007886435331230283
    },
    {
     "key": "Anne",
     "n": 14,
-    "share": 0.027184466019417475,
+    "share": 0.034482758620689655,
     "church_share": 0.015247108307045216
    },
    {
+    "key": "Ciaran",
+    "n": 11,
+    "share": 0.027093596059113302,
+    "church_share": 0.007886435331230283
+   },
+   {
     "key": "Margaret",
-    "n": 12,
-    "share": 0.02330097087378641,
+    "n": 11,
+    "share": 0.027093596059113302,
     "church_share": 0.0015772870662460567
    },
    {
     "key": "Michael",
-    "n": 8,
-    "share": 0.015533980582524271,
+    "n": 5,
+    "share": 0.012315270935960592,
     "church_share": 0.03470031545741325
    },
    {
-    "key": "Fintan",
-    "n": 8,
-    "share": 0.015533980582524271,
-    "church_share": 0.005257623554153523
+    "key": "Moling",
+    "n": 5,
+    "share": 0.012315270935960592,
+    "church_share": 0.0026288117770767614
    },
    {
-    "key": "Moling",
-    "n": 8,
-    "share": 0.015533980582524271,
-    "church_share": 0.0026288117770767614
+    "key": "Holy Trinity",
+    "n": 4,
+    "share": 0.009852216748768473,
+    "church_share": 0.02681
    }
   ],
-  "gb_identified": 68,
+  "gb_identified": 66,
   "gb_top": [
    {
     "key": "Holy Trinity",
@@ -14004,9 +14005,10 @@
     "n": 2
    }
   ],
-  "ie_celtic_share": 0.3941747572815534,
+  "ie_celtic_share": 0.41133004926108374,
   "ie_church_celtic_share": 0.21556256572029442,
-  "excluded_outside_study": 195
+  "excluded_outside_study": 195,
+  "unit": "one row per Wikidata item; items with several coordinate statements are counted once"
  },
  "top_overall_note": "pooled counts are not compared across countries; used only to choose which saints the page lists",
  "n_keys_100plus": 159,

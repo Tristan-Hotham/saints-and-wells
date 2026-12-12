@@ -289,7 +289,9 @@ WC = {"Q27": "IE", "Q145": "GB", "Q26": "GB", "Q38": "IT", "Q142": "FR", "Q55": 
 IRISH = [("Mary", r"t(?:obar|ober|ubber|ubbrid)\s*(?:na\s*)?(?:mhuire|muire|murry|vurry|mhure|mary)"), ("Brigid", r"t(?:obar|ober|ubber)\s*(?:bh|b)r[ií]de|toberbride|tobar\s*bhr[ií]d|tubberbride|toberbreeda"),
          ("Patrick", r"t(?:obar|ober|ubber)\s*(?:ph|p)h?[aá]draig|toberpatrick|tobar\s*ph[aá]draig")]
 wells = []
+_seen_wells = set()   # count each Wikidata item once: the extract has one row per coordinate statement
 for x in HW:
+    if x["w"] in _seen_wells: continue
     c = WC.get(x["country"]); m = re.match(r"Point\(([-\d.eE]+) ([-\d.eE]+)\)", x["c"])
     if not c or not m: continue
     lo_w, la_w = float(m.group(1)), float(m.group(2))
@@ -310,6 +312,7 @@ for x in HW:
             for kk, pat in IRISH:
                 if re.search(pat, lab, re.I): ks = [kk]; break
         if ks: k = ks[0]; how = "label"
+    _seen_wells.add(x["w"])
     wells.append({"qid": x["w"], "country": c, "lon": lo_w, "lat": la_w, "label": lab if not re.match(r"^Q\d+$", lab) else "", "dedication": k or "", "source": how})
 with open(os.path.join(ROOT, "data", "holy_wells.csv"), "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["qid", "country", "lon", "lat", "label", "dedication", "source"]); w.writeheader(); w.writerows(wells)

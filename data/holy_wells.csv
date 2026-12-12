@@ -5,7 +5,6 @@ Q126002299,IE,-7.72388,52.35162,Toberaheena,,none
 Q126203841,IE,-6.954621,52.532345,St. Michael's Well,Michael,label
 Q126374490,IE,-7.2710769,52.7262158,Trinity Well,Holy Trinity,label
 Q126380347,IE,-7.1997242,52.8064471,Cruckny Well,,none
-Q126380347,IE,-7.199663888,52.80658,Cruckny Well,,none
 Q126385950,IE,-7.24782,52.56623,Lady's Well,,none
 Q126388499,IE,-7.3237367,52.859687,Our Lady's Well,Mary,label
 Q126435825,IE,-7.2707298,52.4669135,Saint Brendan's Well,Brendan,label
@@ -19,7 +18,6 @@ Q126448411,IE,-7.1468339,52.6560583,Saint Colman's Well,Colman,label
 Q126448724,IE,-7.4730101,52.7209032,Our Lady's Well,Mary,label
 Q126449613,IE,-7.286839,52.3058113,Tobercanice,,none
 Q126454380,IE,-7.384327,52.501843,St Mary's Well,Mary,label
-Q126454380,IE,-7.3833865,52.5009047,St Mary's Well,Mary,label
 Q126454393,IE,-7.308869,52.795375,Monastery Well,,none
 Q126454405,IE,-7.3331526,52.8193781,St. Finan's Well,Finan,label
 Q126454422,IE,-7.2955635,52.5006254,St Leonard's Well,Leonard,label
@@ -78,7 +76,6 @@ Q126476510,IE,-7.251557,52.651964,Mary's Well,,none
 Q126476522,IE,-7.1867466,52.6540968,St. Martin's Well,Martin,label
 Q126476536,IE,-7.2529393,52.6559448,St. Francis's Well,Francis,label
 Q126478162,IE,-6.990694,52.3853719,St. Fintan's Well,Fintan,label
-Q126478162,IE,-6.9847,52.38751,St. Fintan's Well,Fintan,label
 Q126478185,IE,-7.4031571,52.7578515,Hermit's Well,,none
 Q126478219,IE,-7.1419103,52.5283924,Lady's Well,,none
 Q126478257,IE,-7.354,52.3431182,St. Faghtna's Well,Faghtna,label
@@ -93,7 +90,6 @@ Q126478503,IE,-7.3517775,52.4053673,St. Mocuille's Well,Mocuille,label
 Q126478549,IE,-7.366242,52.417549,Well of the Virgin,,none
 Q126478564,IE,-7.4011848,52.4338757,Tobernaraha,,none
 Q126485841,IE,-7.399405,52.431919,Knockroe holy well,,none
-Q126485841,IE,-7.3932147,52.4325557,Knockroe holy well,,none
 Q126485854,IE,-7.366059,52.446827,St. Bridget’s Well,Brigid,label
 Q126485868,IE,-7.3568852,52.5633242,Maon's Well,,none
 Q126485951,IE,-7.3980944,52.6582721,St. Margaret's Well,Margaret,label
@@ -215,7 +211,6 @@ Q29483966,GB,-4.6226776,52.824788,Ffynnon Aelrhiw,,none
 Q29483979,GB,-4.634916,52.850881,Ffynnon Fair,,none
 Q29491688,GB,-3.2179328,51.494854,St Teilo's Well,Teilo,label
 Q29503669,GB,-4.9326219,51.985956,Holy Well,,none
-Q29503669,GB,-4.9326085,51.985975,Holy Well,,none
 Q30136898,IE,-6.724167,52.689722,Cranavane Well,,none
 Q30136903,IE,-6.780556,52.685,Tobar Bhride Well,Brigid,label
 Q30136905,IE,-7.028611,52.736111,St Laserian's Well,Molaise,label
@@ -243,7 +238,6 @@ Q126499565,IE,-7.2678369,52.7692731,Tobar Muire,Mary,label
 Q126617074,IE,-7.515021,52.673289,Our Lady's Well,Mary,label
 Q126640856,IE,-7.21792,52.817848,Tobar Philib,,none
 Q126643252,IE,-7.3241817,52.747585,Sruth na ceardcha,,none
-Q126643252,IE,-7.306327,52.749493,Sruth na ceardcha,,none
 Q126644654,IE,-7.3151103,52.7822629,St. Patrick’s well,Patrick,label
 Q126645328,IE,-7.1165071,52.787228,Tobar Mhuire,Mary,label
 Q126646306,IE,-7.5844502,52.712537,Lady’s Well,,none
@@ -266,20 +260,16 @@ Q126880801,IE,-6.93508,52.5211,St. Lawrence’s Well,Lawrence,label
 Q126881319,IE,-7.0201831,52.411366,Ballyreddy Holy Well,,none
 Q126888497,IE,-7.5209252,52.65539,St. Patrick’s Well,Patrick,label
 Q126888633,IE,-6.9604757,52.536488,Tobar Bríde,Brigid,label
-Q126888633,IE,-6.96051,52.53738,Tobar Bríde,Brigid,label
 Q126888828,IE,-7.2929779,52.584445,Lady’s Well,,none
 Q126890019,IE,-7.2887152,52.302896,Clonmore Holy Well,,none
 Q126891080,IE,-7.185629,52.473324,Derrynahinch Holy Well,,none
 Q126903155,IE,-7.3078692,52.403244,Garryduff Holy Well,,none
 Q126908400,IE,-7.0196736,52.3740665,Tubberathoggarth,,none
-Q126908400,IE,-7.020493501,52.377109118,Tubberathoggarth,,none
-Q126908400,IE,-7.0204119,52.3771134,Tubberathoggarth,,none
 Q126908675,IE,-7.458609,52.5948937,St. Berchan's Well,Berchan,label
 Q126908814,IE,-6.930207,52.481487,Tobar na Coille,,none
 Q126917635,IE,-7.5044923,52.6894079,Briagoyne,,none
 Q126918872,IE,-7.1191416,52.547041,Kilfane Holy Well,,none
 Q126918993,IE,-7.2246427,52.4410735,Kilkeasy Holy Well,,none
-Q126918993,IE,-7.224659265,52.441104263,Kilkeasy Holy Well,,none
 Q126919152,IE,-7.0451819,52.5149676,Tubberkilkierawn,,none
 Q126919273,IE,-7.395456,52.367945,Friar's Well,,none
 Q126919343,IE,-7.371152,52.414575,Tobar Brigid,,none
@@ -288,7 +278,6 @@ Q126923120,IE,-7.265683,52.60868,Kilmog Holy Well,,none
 Q126923572,IE,-7.2543803,52.7734159,Maudlin Holy Well,,none
 Q126928234,IE,-7.2967513,52.3815366,Templeorum Well,,none
 Q126946350,IE,-7.3425816,52.3888851,Lady's Well,,none
-Q126946350,IE,-7.340568,52.388542,Lady's Well,,none
 Q126946514,IE,-6.984672,52.598915,Cloghvickree,,none
 Q126946657,IE,-7.1356135,52.641325,St. Philomena’s Well,Philomena,label
 Q126949628,IE,-7.3553108,52.5784119,Riesk Holy Well,,none
@@ -363,7 +352,6 @@ Q17678240,GB,-4.61637,50.6566,Holy Well 100m north east of St David's church,Dav
 Q17678432,GB,-4.29271,50.5002,"Dupath holy well, 45m NNE of Dupath Farm",,none
 Q17739473,GB,-4.3422,52.9458,St Cybi's Well,Cybi,label
 Q17741095,GB,-4.0566224,53.306369,St Seiriol's Well,Seiriol,label
-Q17741095,GB,-4.05667,53.3064,St Seiriol's Well,Seiriol,label
 Q17743660,GB,-4.9574122,51.797008,Higgon's Well,,none
 Q17744078,GB,-4.36702,53.0188,Ffynnon Beuno,,none
 Q20595916,GB,-4.3099583,53.414096,Ffynnon Eilian,,none
@@ -794,7 +782,6 @@ Q1995244,IT,9.283611111,40.387222222,Noddule,,none
 Q2108294,IT,8.88611111,40.82861111,Pozzo sacro di Predio Canopoli,,none
 Q2208879,IT,9.54611111,40.93463333,Pozzo sacro di Sa Testa,,none
 Q2222749,IT,8.8199138,39.6166861,Area archeologica di Sant'Anastasia,Anastasia,label
-Q2222749,IT,8.820005,39.616842,Area archeologica di Sant'Anastasia,Anastasia,label
 Q2222846,IT,8.7309719,40.0611421,Santa Cristina nuragic site,Christina,label
 Q2361303,IT,8.8125,40.42305556,Fonte sacra di Su Lumarzu,,none
 Q139551298,IE,-7.8490958,52.1534298,Our Lady's Well,Mary,label
@@ -893,46 +880,12 @@ Q18761807,NL,4.71264,52.6051,Willibrordusput,,none
 Q19289161,IT,9.169484,40.901723,Fonte sacra di Li Paladini,,none
 Q20009322,IT,8.660692,39.603928,Pozzo sacro di Sa Mitza de Nieddinu,,none
 Q24568667,NL,3.481267,51.500684,Willibrordusput,,none
-Q30136898,IE,-6.724167,52.689722,Cranavane Well,,none
 Q47530525,IT,8.76029,40.778065,Pozzo sacro di Nuraghe Irrù,,none
 Q48806853,IT,9.0414584,39.6197059,Gutturu Caddi,,none
 Q48808985,IT,8.883425,40.278851,Pozzo sacro di Cherchizzu,,none
 Q53401080,IT,9.595006,39.564753,Is Pirois sacred well,,none
 Q56724038,NL,5.544647222,51.746830555,Willibrordusputje,,none
 Q77337759,IT,8.86196,39.75072,San Salvatore (Gonnosnò),Christ,label
-Q114439798,IE,-7.26219,52.65325,Kenny's Well,,none
-Q121840779,IE,-7.38951,52.7316,St. Lachtain's Well,Lachtain,label
-Q121842432,IE,-7.1978959,52.6216672,Saint Fiachra's Well,Fiachra,label
-Q122114442,IE,-7.1820207,52.8730601,Church Well,,none
-Q122169828,IE,-7.1628414,52.7059608,Toberpatrick,Patrick,label
-Q122189562,IE,-7.38765,52.54522,Saint Augustine's Well,Augustine,label
-Q122222699,IE,-7.2674769,52.5214964,Toberbride,Brigid,label
-Q122258856,IE,-7.12371,52.53101,Saint Columbkille's Well,Columbkille,label
-Q122258894,IE,-6.9330162,52.5808431,Saint Fiacre's Well,Fiacre,label
-Q122258906,IE,-7.0093773,52.6293381,Lady's Well,,none
-Q122258940,IE,-7.4123852,52.5295948,Toberbride,Brigid,label
-Q122258994,IE,-7.1177989,52.6823464,Saint Scoheen's Well,Scoheen,label
-Q122302328,IE,-7.3914627,52.373694,Tober Muire,Mary,label
-Q122302608,IE,-7.3800887,52.3975027,St. Kieran’s Well,Ciaran,label
-Q122302960,IE,-7.3404778,52.388403,Tubbernamuchthee,,none
-Q122303248,IE,-7.4021043,52.4419089,Church Well,,none
-Q122303936,IE,-7.1857032,52.396613,Saint Luke's Well,Luke,label
-Q122304309,IE,-7.11584,52.4307541,Saint Molin's Well (Mullennakill),Molin,label
-Q122304728,IE,-6.9935724,52.5918795,Toberkyle,,none
-Q122306022,IE,-7.41438,52.5837967,Tobermolua,,none
-Q122306366,IE,-7.4339556,52.6592494,Lady's Well,,none
-Q122307282,IE,-7.2569636,52.6542782,Angel's Well,,none
-Q122307310,IE,-7.5009061,52.77438,Tobar na súl,,none
-Q122307327,IE,-7.4661385,52.7712689,St. Monchin’s Well,Monchin,label
-Q122307353,IE,-7.2376,52.524191,Saint Kieran's Well,Ciaran,label
-Q122309490,IE,-9.7158318,53.1296443,The Bullaun of the Four Beauties,,none
-Q122309515,IE,-9.6965396,53.1342029,St. Soorney's Well,Soorney,label
-Q126374490,IE,-7.2710769,52.7262158,Trinity Well,Holy Trinity,label
-Q126380347,IE,-7.1997242,52.8064471,Cruckny Well,,none
-Q126380347,IE,-7.199663888,52.80658,Cruckny Well,,none
-Q126385950,IE,-7.24782,52.56623,Lady's Well,,none
-Q126388499,IE,-7.3237367,52.859687,Our Lady's Well,Mary,label
-Q126435825,IE,-7.2707298,52.4669135,Saint Brendan's Well,Brendan,label
 Q139568189,IE,-7.727809,54.7549769,Toberbride,Brigid,label
 Q139568221,IE,-8.0996758,54.4856622,Tetunny Well,Brigid,P825
 Q139568248,IE,-8.4429704,54.6281559,St Catherine's Well,Catherine,label
@@ -984,196 +937,6 @@ Q140310174,IE,-6.939544,52.861346,Saint Fiac's Well,Fiac,label
 Q140373161,IE,-8.7920988,52.4079955,Saint Derivla's Well,Derivla,label
 Q140529961,IE,-6.8238683,52.9802464,St Columbkille's Well,Columbkille,label
 Q140529982,IE,-6.8443322,52.9632289,St. Patrick's Well,Patrick,label
-Q126436485,IE,-7.3632748,52.7903396,Saint Brigid's Well (site of),Brigid,label
-Q126438084,IE,-7.3757517,52.6860666,Holy Trinity Well,Holy Trinity,label
-Q126442215,IE,-7.337388,52.5205383,Well of the Virgin,,none
-Q126443543,IE,-7.5555955,52.7225113,Toberpatrick,Patrick,label
-Q126445800,IE,-7.2930503,52.5844902,Saint Dallan's Well,Dallan,label
-Q126447016,IE,-7.0747843,52.6274085,Bastionfort Well,,none
-Q126448411,IE,-7.1468339,52.6560583,Saint Colman's Well,Colman,label
-Q126448724,IE,-7.4730101,52.7209032,Our Lady's Well,Mary,label
-Q126449613,IE,-7.286839,52.3058113,Tobercanice,,none
-Q126454380,IE,-7.384327,52.501843,St Mary's Well,Mary,label
-Q126454380,IE,-7.3833865,52.5009047,St Mary's Well,Mary,label
-Q126454393,IE,-7.308869,52.795375,Monastery Well,,none
-Q126454405,IE,-7.3331526,52.8193781,St. Finan's Well,Finan,label
-Q126454422,IE,-7.2955635,52.5006254,St Leonard's Well,Leonard,label
-Q126454436,IE,-7.0188188,52.4035959,Cáit Ryder's Well,,none
-Q126454444,IE,-7.3356296,52.5417788,Well of the Rags,,none
-Q126454471,IE,-7.3038835,52.5426666,St. Bridget's Well,Brigid,label
-Q126454486,IE,-7.3114049,52.5532153,Well of the head,,none
-Q126454603,IE,-7.230081,52.5462408,St. Mogue's Well,Mogue,label
-Q126454685,IE,-7.587655,52.788088,Priest's Well,,none
-Q126454692,IE,-7.6178959,52.7784911,St Michael's Well,Michael,label
-Q126454720,IE,-7.322077,52.382451,Tubber a' Teampuill,,none
-Q126454730,IE,-7.264163,52.405097,Tree well,,none
-Q126454746,IE,-7.2786871,52.3488449,Tobernabrone,,none
-Q126454785,IE,-7.420264,52.7358354,Tobernapeastia,,none
-Q126454804,IE,-7.4985966,52.7742288,Saint Elakan's Well,Elakan,label
-Q126454823,IE,-7.0723801,52.6272302,St Patrick's Well,Patrick,label
-Q126454844,IE,-6.9566958,52.5411618,Lady's Well,,none
-Q126454857,IE,-7.0118633,52.5506574,Toberelleen,,none
-Q126454878,IE,-7.305647,52.600809,Patron Well,,none
-Q126454901,IE,-7.2906733,52.7611516,St Paul's Well,Paul,label
-Q126454954,IE,-7.0698108,52.5104802,St. Michael's Well,Michael,label
-Q126456399,IE,-7.0504285,52.507721,St. Kieran's Well,Ciaran,label
-Q126456441,IE,-7.0681791,52.4892388,Columbkille's Well,,none
-Q126456468,IE,-7.0437511,52.4878257,Holy Cross well,Holy Cross,label
-Q126456487,IE,-7.1257749,52.4660232,Well of the Festival,,none
-Q126456561,IE,-7.1986981,52.5398448,St. John's Well,John,label
-Q126456648,IE,-7.0324988,52.3277874,Tobernagolumb,,none
-Q126456660,IE,-7.1011717,52.5672147,Toberatoo,,none
-Q126456893,IE,-7.047064,52.512066,St Kieran's Well,Ciaran,label
-Q126456933,IE,-7.2049487,52.3921566,Easter Well,,none
-Q126458702,IE,-7.4459883,52.4752746,St. Nicholas's Well (Killamery),Nicholas,label
-Q126459109,IE,-7.408839,52.4410859,Tobernagloghlin,,none
-Q126459695,IE,-7.0412334,52.3693873,Tobermurry,Mary,label
-Q126460137,IE,-7.0419389,52.369158,St. Cuan's Well,Cuan,label
-Q126460326,IE,-7.167368,52.3039766,Toberenan,,none
-Q126461036,IE,-7.0256207,52.3475564,St. James's Well,James,label
-Q126472816,IE,-7.45858,52.594875,St. Berchan's Well,Berchan,label
-Q126472909,IE,-7.216696,52.482866,Trinity Well,Holy Trinity,label
-Q126472933,IE,-7.3639912,52.5342542,St. James's Well,James,label
-Q126472950,IE,-7.2321166,52.3893989,Well of the Tree,,none
-Q126472968,IE,-7.2510033,52.3958311,Toberacluggeen,,none
-Q126472997,IE,-7.2451643,52.2695346,Tobernakill,,none
-Q126473028,IE,-7.2406982,52.2763108,Tobernakill,,none
-Q126473043,IE,-7.4356623,52.619884,Tobernadaun,,none
-Q126473306,IE,-6.986868,52.579222,Aughkiletaun Holy Well,,none
-Q126473935,IE,-6.9785474,52.5958102,Toberboy,,none
-Q126474220,IE,-6.972305,52.601909,Tobernadean,,none
-Q126474430,IE,-6.971132,52.600542,Cody's Well,,none
-Q126474583,IE,-7.3454855,52.7536764,St. Catherine's Well,Catherine,label
-Q126474774,IE,-7.169588,52.7028688,St John's Well,John,label
-Q126475983,IE,-7.1991669,52.8047061,Spa Well,,none
-Q126476470,IE,-7.0740663,52.2757005,Tobermurry,Mary,label
-Q126476487,IE,-7.2573876,52.6491293,St Rioch's Well,Rioch,label
-Q126476500,IE,-7.2904568,52.6897792,St. Brendan's Well,Brendan,label
-Q126476510,IE,-7.251557,52.651964,Mary's Well,,none
-Q126476522,IE,-7.1867466,52.6540968,St. Martin's Well,Martin,label
-Q126476536,IE,-7.2529393,52.6559448,St. Francis's Well,Francis,label
-Q126478162,IE,-6.990694,52.3853719,St. Fintan's Well,Fintan,label
-Q126478162,IE,-6.9847,52.38751,St. Fintan's Well,Fintan,label
-Q126478185,IE,-7.4031571,52.7578515,Hermit's Well,,none
-Q126478219,IE,-7.1419103,52.5283924,Lady's Well,,none
-Q126478257,IE,-7.354,52.3431182,St. Faghtna's Well,Faghtna,label
-Q126478330,IE,-7.1259568,52.6601663,Tobar Neaska,,none
-Q126478389,IE,-7.492627,52.685886,Lady's Well,,none
-Q126478427,IE,-7.2425353,52.3392014,Tubbrid Holy Well,,none
-Q126478438,IE,-7.4804056,52.7132149,Toberpatrick,Patrick,label
-Q126478455,IE,-7.3553363,52.5784233,Felix's Well,,none
-Q126478471,IE,-7.1019041,52.5801749,St. David's Well,David,label
-Q126478483,IE,-7.3551267,52.4041519,Tobernamonine,,none
-Q126478503,IE,-7.3517775,52.4053673,St. Mocuille's Well,Mocuille,label
-Q126478549,IE,-7.366242,52.417549,Well of the Virgin,,none
-Q126478564,IE,-7.4011848,52.4338757,Tobernaraha,,none
-Q126485841,IE,-7.399405,52.431919,Knockroe holy well,,none
-Q126485841,IE,-7.3932147,52.4325557,Knockroe holy well,,none
-Q126485854,IE,-7.366059,52.446827,St. Bridget’s Well,Brigid,label
-Q126485868,IE,-7.3568852,52.5633242,Maon's Well,,none
-Q126485951,IE,-7.3980944,52.6582721,St. Margaret's Well,Margaret,label
-Q126486012,IE,-7.3787,52.4673,St. Nicholas's Well,Nicholas,label
-Q126486052,IE,-7.2739122,52.3212394,Thibberawling,,none
 Q126486113,IE,-7.402995,52.527483,Tobernaskeagh,,none
-Q126486113,IE,-7.402843,52.5274756,Tobernaskeagh,,none
-Q126486274,IE,-7.3193448,52.3538849,John's Well,,none
-Q126486300,IE,-7.26833,52.32063,St Thomas' Well,Thomas,label
-Q126486539,IE,-7.397803,52.46853,St Rosentha's well,Rosentha,label
-Q126486675,IE,-7.5059687,52.6522946,Holy Cross Well,Holy Cross,label
-Q126487120,IE,-7.2869104,52.7352502,St Coleman's Well,Coleman,label
-Q126487167,IE,-7.2187,52.64815,Saint Molagga's Well,Molagga,label
-Q126487358,IE,-7.3565632,52.6115585,St Brigid's Well,Brigid,label
-Q126487395,IE,-7.2600183,52.3184829,Saint Brigid's Well,Brigid,label
-Q126487405,IE,-7.2534771,52.3211064,Saint Patrick's Well,Patrick,label
-Q126487430,IE,-7.0564867,52.4072876,Saint Moling’s Well,Moling,label
-Q126489046,IE,-6.9438284,52.4894269,Saint Moling's Well,Moling,label
-Q126489560,IE,-7.2531512,52.6533144,St. Kieran's Well,Ciaran,label
-Q126491081,IE,-7.4100819,52.5503076,Well of the Rags,,none
-Q126491170,IE,-7.4110115,52.5508176,Tobar an chinn,,none
-Q126499565,IE,-7.2678369,52.7692731,Tobar Muire,Mary,label
-Q126617074,IE,-7.515021,52.673289,Our Lady's Well,Mary,label
-Q126640856,IE,-7.21792,52.817848,Tobar Philib,,none
-Q126643252,IE,-7.3241817,52.747585,Sruth na ceardcha,,none
-Q126643252,IE,-7.306327,52.749493,Sruth na ceardcha,,none
-Q126644654,IE,-7.3151103,52.7822629,St. Patrick’s well,Patrick,label
-Q126645328,IE,-7.1165071,52.787228,Tobar Mhuire,Mary,label
-Q126646306,IE,-7.5844502,52.712537,Lady’s Well,,none
-Q126648035,IE,-7.144154,52.278003,St. Synan’s Well,Synan,label
-Q126649228,IE,-7.2775479,52.5438145,Lacken Well,,none
-Q126655791,IE,-7.1313489,52.813868,Caereeachth Well,,none
-Q126657210,IE,-7.2979334,52.6195581,St. David's Well,David,label
-Q126661717,IE,-7.275597,52.345053,Tubberafauna,,none
-Q126662780,IE,-7.036788,52.465051,St Broondhawn's Well,Broondhawn,label
-Q126664812,IE,-7.244749,52.484994,St. Kieran's holy well,Ciaran,label
-Q126665980,IE,-7.2299875,52.2905247,St. Kieran's holy well,Ciaran,label
-Q126680965,IE,-7.3795768,52.6031725,St. Nicholas's Well,Nicholas,label
-Q126681001,IE,-7.0683171,52.3178311,Tubberphawdhrig,,none
-Q126681256,IE,-7.0589943,52.3689138,St Briget's Well,Briget,label
-Q126685062,IE,-7.23905,52.65153,Lacken Well,,none
-Q126876178,IE,-7.2109428,52.881009,Broochgarrig,,none
-Q126878516,IE,-7.243734,52.566101,St. Michael's Well,Michael,label
-Q126880147,IE,-7.012619,52.425781,Ballyneale Holy Well,,none
-Q126880801,IE,-6.93508,52.5211,St. Lawrence’s Well,Lawrence,label
-Q126881319,IE,-7.0201831,52.411366,Ballyreddy Holy Well,,none
-Q126888497,IE,-7.5209252,52.65539,St. Patrick’s Well,Patrick,label
-Q126888633,IE,-6.9604757,52.536488,Tobar Bríde,Brigid,label
-Q126888633,IE,-6.96051,52.53738,Tobar Bríde,Brigid,label
-Q126888828,IE,-7.2929779,52.584445,Lady’s Well,,none
-Q126890019,IE,-7.2887152,52.302896,Clonmore Holy Well,,none
-Q126891080,IE,-7.185629,52.473324,Derrynahinch Holy Well,,none
-Q126903155,IE,-7.3078692,52.403244,Garryduff Holy Well,,none
-Q126908400,IE,-7.0196736,52.3740665,Tubberathoggarth,,none
-Q126908400,IE,-7.020493501,52.377109118,Tubberathoggarth,,none
-Q126908400,IE,-7.0204119,52.3771134,Tubberathoggarth,,none
-Q126908675,IE,-7.458609,52.5948937,St. Berchan's Well,Berchan,label
-Q126908814,IE,-6.930207,52.481487,Tobar na Coille,,none
-Q126917635,IE,-7.5044923,52.6894079,Briagoyne,,none
-Q126918872,IE,-7.1191416,52.547041,Kilfane Holy Well,,none
-Q126918993,IE,-7.2246427,52.4410735,Kilkeasy Holy Well,,none
-Q126918993,IE,-7.224659265,52.441104263,Kilkeasy Holy Well,,none
-Q126919152,IE,-7.0451819,52.5149676,Tubberkilkierawn,,none
-Q126919273,IE,-7.395456,52.367945,Friar's Well,,none
-Q126919343,IE,-7.371152,52.414575,Tobar Brigid,,none
-Q126919579,IE,-7.149174,52.6724766,St. Mogarra’s Well,Mogarra,label
-Q126923120,IE,-7.265683,52.60868,Kilmog Holy Well,,none
-Q126923572,IE,-7.2543803,52.7734159,Maudlin Holy Well,,none
-Q126928234,IE,-7.2967513,52.3815366,Templeorum Well,,none
-Q126946350,IE,-7.3425816,52.3888851,Lady's Well,,none
-Q126946350,IE,-7.340568,52.388542,Lady's Well,,none
-Q126946514,IE,-6.984672,52.598915,Cloghvickree,,none
-Q126946657,IE,-7.1356135,52.641325,St. Philomena’s Well,Philomena,label
-Q126949628,IE,-7.3553108,52.5784119,Riesk Holy Well,,none
-Q126949787,IE,-7.344272,52.62132,Rossdama holy well,,none
-Q126949808,IE,-6.98617,52.38687,Loughman’s Well,,none
-Q127047665,IE,-6.950603,52.453135,Carranroe holy well,,none
-Q127433772,IE,-7.3666737,52.4791178,Graigue holy well,,none
-Q129263926,IE,-7.1637296,52.5134682,Holy Well,,none
-Q129348459,IE,-7.317274,52.486141,Spa Well,,none
-Q129906303,IE,-7.514728,52.921361,St. Canice's Well,Canice,label
-Q130266414,IE,-7.419903,53.011028,St Fintan's Well,Fintan,label
-Q130266513,IE,-7.790414,53.066093,St Kieran's Well,Ciaran,label
-Q130313770,IE,-7.3464415,52.8322578,Friday Well,,none
-Q130313956,IE,-7.329571,52.850463,Lodge Well,,none
-Q130479429,IE,-7.712605,51.948073,Saint Declan's Well,Declan,label
-Q131396044,IE,-9.2661977,52.3102686,St. Moling's Well,Moling,label
-Q131625906,GB,-6.8406725,55.0429992,St Lowry's Well,Lowry,label
-Q132889275,IE,-7.058623291,52.6885911,Kellymount Holy Well,,none
-Q132891725,IE,-7.032253851,52.568537027,Glencoum Holy Well,,none
-Q133258302,IE,-7.293038,52.584394,St. Dallan's Well,Dallan,label
-Q133260965,IE,-7.2388642,52.6496987,Canal Walk Well,,none
-Q133567306,IE,-7.1579263,52.6484644,Tobernaleibe,,none
-Q133806076,IE,-7.1190579,52.8285683,St Longory's Well,Longory,label
-Q137177937,IE,-8.409181,54.401369,Tober Paluck,,none
-Q138765932,IE,-9.152687,51.935195,Saint Abbán's Well,Abbán,label
-Q138767843,IE,-9.166232,51.937622,Saint Gobnait's Well,Gobnait,label
-Q138767857,IE,-9.168067,51.938287,,,none
-Q138822463,IE,-9.0716702,52.38199,Saint Ite's Well,Ite,label
-Q139099857,IE,-6.8599078,52.6006757,Tobermadalowan,,none
-Q139102353,IE,-6.977823,52.7259155,St Patrick's Well,Patrick,label
-Q139254211,IE,-6.8821601,52.1656599,St Helen's Well,Helen,label
-Q140170152,IE,-9.0547138,52.596615,Barrigone Well,,none
-Q140310174,IE,-6.939544,52.861346,Saint Fiac's Well,Fiac,label
-Q126486113,IE,-7.402995,52.527483,Tobernaskeagh,,none
-Q126486113,IE,-7.402843,52.5274756,Tobernaskeagh,,none
 Q126486274,IE,-7.3193448,52.3538849,John's Well,,none
 Q126486300,IE,-7.26833,52.32063,St Thomas' Well,Thomas,label

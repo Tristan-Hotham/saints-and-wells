@@ -245,7 +245,7 @@ ol.m{padding-left:22px}ol.m li{margin-bottom:8px}
 <li><b>Checking.</b> Of {{validation.core_rules.ALL.both|int}} churches with both P825 and a saint in their name, the name reader agrees with P825 on {{validation.core_rules.ALL.share|pct1}}. I then learned {{validation.n_aliases|raw}} aliases for names the rules did not know (such as Flemish Kwintens for Quentin) from churches that have both; learned on one half of the churches and tested on the other, agreement is {{validation.rules_plus_heldout_aliases.ALL.share|pct1}}.</li>
 <li><b>Maps and regions.</b> Hexagons are 20 km from centre to corner in the European LAEA projection. Regions are NUTS 2016 level 2 (Eurostat GISCO). Variety is rarefied richness at 100 churches. Signature saints need at least eight churches in the region.</li>
 <li><b>Michael and height.</b> Ground height from AWS Terrain Tiles (zoom 10) at each church in Britain and Ireland, compared with 24 points 500 m and 1 km away.</li>
-<li><b>Holy wells.</b> {{wells.n|int}} Wikidata holy wells in the study countries; dedication from P825 or the name (St X's Well, Lady's Well, and Irish Tobar Mhuire, Tobar Bhríde and Tobar Phádraig forms).</li>
+<li><b>Holy wells.</b> {{wells.n|int}} Wikidata holy wells in the study countries, each item counted once; dedication from P825 or the name (St X's Well, Lady's Well, and Irish Tobar Mhuire, Tobar Bhríde and Tobar Phádraig forms).</li>
 </ol>
 <div class="note">
 <h3>Caveats</h3>
@@ -255,14 +255,14 @@ ol.m{padding-left:22px}ol.m li{margin-bottom:8px}
 
 <div class="cta">
   <a class="p" href="https://blog.tristanhotham.com/2026/10/27/saints-and-wells/">Read the blog post</a>
-  <a href="https://doi.org/10.5281/zenodo.23677171">Paper and data (Zenodo)</a>
+  <a href="https://doi.org/10.5281/zenodo.23677170">Paper and data (Zenodo)</a>
   <a href="https://github.com/Tristan-Hotham/saints-and-wells">Data and code</a>
   <a href="https://blog.tristanhotham.com/">More history data</a>
 </div>
 
 <footer>
   <p>Dr Tristan Hotham, researcher on social media, campaigns and politics. Independent researcher. ORCID <a href="https://orcid.org/0000-0003-4931-9349">0000-0003-4931-9349</a>.</p>
-  <p>Cite as: Hotham, T. (2026) <i>Whose Church Is It? Church dedications and holy wells across Western Europe</i>. Zenodo. <a href="https://doi.org/10.5281/zenodo.23677171">https://doi.org/10.5281/zenodo.23677171</a></p>
+  <p>Cite as: Hotham, T. (2026) <i>Whose Church Is It? Church dedications and holy wells across Western Europe</i>. Zenodo. <a href="https://doi.org/10.5281/zenodo.23677170">https://doi.org/10.5281/zenodo.23677170</a></p>
   <p>Church and holy well data: <a href="https://www.wikidata.org/">Wikidata</a>, CC0. Regions: Eurostat GISCO NUTS 2016, © EuroGeographics for the administrative boundaries. Country outlines: Natural Earth (public domain). Terrain: <a href="https://registry.opendata.aws/terrain-tiles/">AWS Terrain Tiles</a> by Mapzen/Tilezen (<a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">attribution</a>). Base map tiles © Esri. Map library: Leaflet.</p>
   <p>The derived data and text on this page are released under CC BY 4.0. Code is MIT.</p>
   <p>I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.</p>
@@ -469,8 +469,8 @@ resp(document.getElementById("richc"), (W, nar) => {
 resp(document.getElementById("wellc"), (W, nar) => {
   const rows = R.wells.ie_top.slice(0, 8), rowH = 34, m = { l: nar ? 80 : 100, r: 50, t: 4, b: 30 }, H = rows.length * rowH + m.t + m.b;
   const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Ireland: dedications of holy wells and churches" }, document.getElementById("wellc"));
-  const max = .25, X = v => m.l + v / max * (W - m.l - m.r);
-  [0, .05, .1, .15, .2, .25].forEach(t => { el("line", { x1: X(t), x2: X(t), y1: m.t, y2: H - m.b, stroke: "var(--rule)" }, svg); lbl(svg, X(t), H - m.b + 16, pc(t), "lab m s", "middle"); });
+  const max = .3, X = v => m.l + v / max * (W - m.l - m.r);
+  [0, .05, .1, .15, .2, .25, .3].forEach(t => { el("line", { x1: X(t), x2: X(t), y1: m.t, y2: H - m.b, stroke: "var(--rule)" }, svg); lbl(svg, X(t), H - m.b + 16, pc(t), "lab m s", "middle"); });
   rows.forEach((r, i) => { const y = m.t + i * rowH; lbl(svg, m.l - 8, y + 20, r.key, "lab", "end");
     const a = el("rect", { x: m.l, y: y + 5, width: X(r.share) - m.l, height: 11, fill: "var(--gold)" }, svg);
     const b = el("rect", { x: m.l, y: y + 18, width: Math.max(1, X(r.church_share) - m.l), height: 11, fill: "var(--fg)", opacity: .75 }, svg);

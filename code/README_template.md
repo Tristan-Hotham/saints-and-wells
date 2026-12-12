@@ -4,7 +4,7 @@ Which saint is each church in Western Europe dedicated to? {{n_churches|int}} ch
 
 **Interactive version:** https://tristan-hotham.github.io/saints-and-wells/
 **Blog post:** https://blog.tristanhotham.com/2026/10/27/saints-and-wells/
-**Paper and archived data:** https://doi.org/10.5281/zenodo.23677171
+**Paper and archived data:** https://doi.org/10.5281/zenodo.23677170
 
 By Dr Tristan Hotham (Independent researcher, ORCID 0000-0003-4931-9349).
 
@@ -29,7 +29,8 @@ All shares are within a country or region, because Wikidata's coverage of church
 - `data/dedications.csv`: every dedication name with its type and counts by country.
 - `data/regions.csv`: NUTS 2016 level 2 regions: churches, identified, top dedication, leading saint, Mary's share, variety (rarefied richness at 100), signature saint, shares of selected saints.
 - `data/hex20_leading.geojson`: 20 km hexagons with the leading dedication and leading saint.
-- `data/holy_wells.csv`: Wikidata holy wells in the study countries with the dedication read.
+- `data/holy_wells.csv`: Wikidata holy wells in the study countries with the dedication read, one row per Wikidata item.
+- `data/holy_well_points.csv`: every coordinate row of those wells as extracted (an item with several coordinate statements has several rows).
 - `data/results.json`: every number quoted on the page, in the paper, the blog post and the collage.
 - `data/geo/`: country outlines, background land and NUTS 2 regions used by the analysis.
 - `code/`: Python scripts, run in order: `01_geo.py`, `02_parse.py`, `03_analyse.py`, `04_build_site.py`, `05_header.py`. `saints.py` holds the name parser and normalisation table; `dem.py` the terrain lookup; `shots.py` renders check screenshots. `release/` holds the paper, blog figures and Zenodo files; `reddit/` the collage.
@@ -56,6 +57,6 @@ Python 3 with numpy, scipy, shapely, pyproj, matplotlib and playwright. Set `WD_
 
 ## Citation
 
-Hotham, T. (2026) *Whose Church Is It? Church dedications and holy wells across Western Europe*. Zenodo. https://doi.org/10.5281/zenodo.23677171
+Hotham, T. (2026) *Whose Church Is It? Church dedications and holy wells across Western Europe*. Zenodo. https://doi.org/10.5281/zenodo.23677170
 
 I wrote the text, with drafting and editing assistance from Claude (Anthropic), which also helped prepare the analysis code. I reviewed and checked all text and results.
