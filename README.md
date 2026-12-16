@@ -1,5 +1,14 @@
 # Whose Church Is It?
 
+> **Data sources and reuse**
+>
+> The NUTS 2 geometry comes from Eurostat GISCO via Nuts2json. © EuroGeographics for the administrative boundaries. The GISCO conditions require attribution and restrict commercial use. These conditions apply to the geometry separately from rights in the study’s church and well counts. The Nuts2json software licence does not cover the boundaries.
+>
+> The CC BY 4.0 licence covers the author’s original contributions only, to the extent the author holds the rights. Third-party material keeps its own terms. The author’s original code is available under MIT.
+>
+> [Source 1](https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units) · [Source 2](https://github.com/eurostat/Nuts2json#copyright)
+
+
 Which saint is each church in Western Europe dedicated to? 279,212 church buildings from Wikidata in the United Kingdom, Ireland, France, Belgium, the Netherlands, Luxembourg, Germany, Switzerland, Austria, Italy, Spain and Portugal, sorted by their patron, with a hexagon map of leading saints, regional patrons, a test of St Michael and high ground, St James and Santiago, and Ireland's holy wells.
 
 **Interactive version:** https://tristan-hotham.github.io/saints-and-wells/
@@ -49,7 +58,7 @@ Caveats: this is a map of Wikidata, whose coverage and use of P825 vary by count
 - Terrain for the Michael test: AWS Terrain Tiles by Mapzen/Tilezen (zoom 10), sources including SRTM, GMTED2010, ETOPO1 and national datasets; attribution https://github.com/tilezen/joerd/blob/master/docs/attribution.md. Not included here.
 - Base map tiles on the page: Esri. Map library: Leaflet.
 
-Derived data, text and figures: CC BY 4.0. Code: MIT (see `LICENSE`).
+See the source terms and reuse notice above.
 
 ## Rerun
 

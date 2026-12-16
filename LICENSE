@@ -20,8 +20,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This licence covers the code in code/ and the page scripts. The data in data/,
-the text of the page and the figures are released under the Creative Commons
-Attribution 4.0 International licence (CC BY 4.0,
-https://creativecommons.org/licenses/by/4.0/). The source data from Wikidata
-are CC0. See README.md for the other sources and their terms.
+The MIT licence above covers the author’s original software.
+
+Eurostat GISCO NUTS 2016 boundaries
+
+The NUTS 2 geometry comes from Eurostat GISCO via Nuts2json. © EuroGeographics for the administrative boundaries. The GISCO conditions require attribution and restrict commercial use. These conditions apply to the geometry separately from rights in the study’s church and well counts. The Nuts2json software licence does not cover the boundaries.
+
+Wikidata is CC0. Natural Earth outlines are public domain. The CC BY 4.0 licence covers the author’s original contributions only, to the extent the author holds the rights. Third-party material keeps its own terms. The author’s original code is available under MIT.
+
+https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units
+https://github.com/eurostat/Nuts2json#copyright
+
+See README.md for source-specific credits and citations.
