@@ -1,5 +1,7 @@
 # Whose Church Is It?
 
+> **Reuse.** © EuroGeographics for the administrative boundaries. The Eurostat GISCO NUTS 2016 boundaries are for non-commercial use and are excluded from CC BY 4.0. Obtain the boundary layer from its source under its own terms. [Source terms](LICENCES.md)
+
 > **Data sources and reuse**
 >
 > The NUTS 2 geometry comes from Eurostat GISCO via Nuts2json. © EuroGeographics for the administrative boundaries. The GISCO conditions require attribution and restrict commercial use. These conditions apply to the geometry separately from rights in the study’s church and well counts. The Nuts2json software licence does not cover the boundaries.

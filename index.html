@@ -191,7 +191,7 @@ ol.m{padding-left:22px}ol.m li{margin-bottom:8px}
 <p>Nicholas, patron of sailors and merchants, is strongest along the North Sea and Baltic coasts: Groningen (11%), Friesland (NL) and Brandenburg. Lambert, the bishop of Maastricht killed at Liège, belongs to the Low Countries, peaking in Noord-Brabant (5.3%). Boniface, killed near Dokkum, has his highest share in Friesland (NL) (3.8%); Kilian, martyred at Würzburg, in Unterfranken (2.7%); Ambrose of Milan in Ticino (2.1%) and Lombardia (1.1%). These are small shares, but they are almost nowhere else.</p>
 <p>To find each region's own saint, I looked for the saint with at least eight churches in a region whose share there most exceeds its share in the rest of the same country. The result is a roll-call of local bishops, hermits and founders, many with every one of their country's churches in that one region:</p>
 <div class="sig" id="sig"></div>
-<p class="src">Regions are NUTS 2016 level 2. 'Of the country's' counts churches with that dedication in the same country.</p>
+<p class="src">Regions are NUTS 2016 level 2. © EuroGeographics for the administrative boundaries. 'Of the country's' counts churches with that dedication in the same country.</p>
 
 <h2><span class="n">05 · The road to Santiago</span>James near his shrine</h2>
 <p>By tradition the apostle James is buried at Santiago de Compostela, the goal of one of medieval Europe's great pilgrimages. In Spain, his share of churches does fall away with distance from the cathedral: 6.6% of churches within 150 km (mostly Galicia), 3.1% at 300 to 500 km and 2.1% at 500 to 750 km. Galicia as a whole has 6.6%, against 3.8% for Spain. Beyond Spain the gradient is faint: France's share drifts from 1.6% in the south-west to 1.2% beyond 1,000 km, and Britain, at 2.8%, has more of him than France. Pilgrim roads may have spread his cult, but they do not leave a clear trail in church names.</p>
@@ -238,6 +238,7 @@ ol.m{padding-left:22px}ol.m li{margin-bottom:8px}
 </div>
 
 <h2><span class="n">10 · Method</span>How I did it</h2>
+<p id="study-reuse" style="font-size:1rem;line-height:1.55;max-width:73ch;margin:1.25rem 0;overflow-wrap:anywhere"><strong>Reusing the data.</strong> © EuroGeographics for the administrative boundaries. The Eurostat GISCO NUTS 2016 boundaries are for non-commercial use and are excluded from CC BY 4.0. Obtain the boundary layer from its source under its own terms. <a href="https://github.com/Tristan-Hotham/saints-and-wells/blob/main/LICENCES.md">Source credits and terms</a>.</p>
 <ol class="m">
 <li><b>Churches.</b> Every Wikidata item classed as a church building with coordinates in the twelve countries, extracted per country, deduplicated by item and kept if it falls on the European mainland or islands (no Canaries, Azores, Madeira or overseas France): 279,212 buildings. The list includes chapels, ruins and some former churches.</li>
 <li><b>Dedication.</b> Where Wikidata records 'dedicated to' (P825) I use it (47,902 churches). Otherwise I read the name: saint prefixes in each language (St, Saint, Sainte, Sankt, Hl., Sint, San, Santa, Santo, Santi, Sant', São and more), French hyphenated forms (Saint-Martin, but not 'église de Saint-Rémy', which is a place), German and Dutch compounds (Martinskirche, Nikolaikirche, Marienkerk), and fixed titles (Notre-Dame, Unserer Lieben Frau, Onze-Lieve-Vrouw, Nuestra Señora, Nossa Senhora, Madonna, Sacré-Cœur, Holy Trinity, Santiago). A table of name forms maps the languages to one saint: Pierre, Pietro, Pedro, Petrus and Pieter are all Peter. It combines a hand-written core with the English, French, German, Spanish, Italian and Latin labels of all 2,129 dedication items used in the data. Names the table does not know stand as their own saint.</li>
@@ -320,7 +321,7 @@ const CELLS = D.cells.map(c => { const cnt = {}; for (let i = 0; i < c[9].length
   map.attributionControl.setPrefix('<a href="https://leafletjs.com">Leaflet</a>');
   map.on("focus", () => map.scrollWheelZoom.enable()); map.on("blur", () => map.scrollWheelZoom.disable());
   const tileUrl = () => `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${isDark() ? "World_Dark_Gray_Base" : "World_Light_Gray_Base"}/MapServer/tile/{z}/{y}/{x}`;
-  const tiles = L.tileLayer(tileUrl(), { maxZoom: 16, attribution: "Tiles &copy; Esri · Churches: Wikidata (CC0)" }).addTo(map);
+  const tiles = L.tileLayer(tileUrl(), { maxZoom: 16, attribution: "Tiles &copy; Esri · Churches: Wikidata (CC0) · &copy; EuroGeographics for the administrative boundaries" }).addTo(map);
   const rend = L.canvas({ padding: .3, tolerance: 2 });
   const polys = CELLS.map(c => { const p = L.polygon(c.v, { renderer: rend, weight: .6 }); p.on("click", e => { L.DomEvent.stopPropagation(e); select(c); }); p.addTo(map); return p; });
   const wellLayer = L.layerGroup();

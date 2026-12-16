@@ -32,3 +32,8 @@ https://ec.europa.eu/eurostat/web/gisco/geodata/statistical-units
 https://github.com/eurostat/Nuts2json#copyright
 
 See README.md for source-specific credits and citations.
+
+Source exclusions
+
+© EuroGeographics for the administrative boundaries. The Eurostat GISCO NUTS 2016 boundaries are for non-commercial use and are excluded from CC BY 4.0. Obtain the boundary layer from its source under its own terms.
+See LICENCES.md for the component terms and links.
